@@ -1,0 +1,17 @@
+# Ignore everything by default
+*
+
+# Allow Python scripts at repo root
+!/*.py
+
+# Allow raw data and contents
+!raw_data/
+!raw_data/**
+
+# Allow notes and contents
+!notes/
+!notes/**
+
+# Allow top-level metadata
+!README.md
+!.gitignore
